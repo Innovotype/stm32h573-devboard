@@ -48,7 +48,7 @@ Open `hardware/kicad/STM32_Light-Show.kicad_pro` in KiCad 10 or later. Symbols a
 
 ## Credits
 
-Built following the RoboticWorx tutorial [Build custom STM32s from scratch](https://roboticworx.io/blogs/projects/build-custom-stm32s-from-scratch-tutorial), which uses the same feature set. This repository contains my KiCad implementation of the board.
+The feature set follows the RoboticWorx tutorial [Build custom STM32s from scratch](https://roboticworx.io/blogs/projects/build-custom-stm32s-from-scratch-tutorial). The schematic capture and PCB layout in this repository were done by hand, by me.
 
 ## License
 
